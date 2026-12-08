@@ -2,7 +2,7 @@
 
 Version 3.3 is published in the WordPress.org theme directory. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.1. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
 
-Version 4.0 is ready: tagged `v4.0` (commit e0e4668) and published as a GitHub pre-release, with the theme zip built by `git archive`. Nilo is using it on his own sites and asking other people to test it. Once it is tested, it goes to the theme directory; before that upload, the `style.css` description will be rewritten to explain what the theme does (approved by Nilo, translatable string).
+Version 4.0 is released on GitHub (final release, tagged `v4.0` at commit 51d5694, tested up to WordPress 7.2), with the theme zip built by `git archive`. Next: upload it to the theme directory; before that upload, the `style.css` description will be rewritten to explain what the theme does (approved by Nilo, translatable string).
 
 The front end stays the same blank page, only lighter; 4.0 is about the editing experience: block editor, classic editor and page builders, used directly or through AI tools. Supported page builders: Elementor, Beaver Builder, SiteOrigin, WPBakery (Visual Composer) and Brizy. Divi is not supported: Divi 4 adds its assets to every page and Divi 5 only ships as a theme. Milestones:
 
@@ -11,12 +11,13 @@ The front end stays the same blank page, only lighter; 4.0 is about the editing 
 3. Page builders: done (`templates/builder-preview.php` and `assets/css/builder-preview.css` for builder previews; builder layout assets removed from the blank page).
 4. Theme directory listing: `readme.txt` done; the `style.css` description is pending, before the upload.
 5. GitHub repository: `README.md` and `CHANGELOG.md` done; the repository description and topics are pending.
-6. Release 4.0: pre-release published, pending tests and the upload to the theme directory.
+6. Release 4.0: final GitHub release published; the upload to the theme directory is pending.
 
 ## Log
 
 Newest entries first. One per work session, brief.
 
+- 2026-12-08: WordPress 7.2 is out. Compared it with 7.1.5 on Playground: the same front-end HTML for visitors, admin pages without PHP errors, the same block editor styles. Raised "Tested up to" to 7.2, moved the `v4.0` tag to 51d5694, rebuilt the zip and published 4.0 as the final GitHub release. The Studio site is still on the old WordPress: the Studio CLI (2.2.0) no longer matches the Studio app and needs updating first.
 - 2026-11-23: Retested Playground issue WordPress/wordpress-playground#4615 (constants lost with several workers, found while working on 4.0) on Playground CLI 3.1.66: fixed (0 failures in 18 starts, against 18 of 18 on 3.1.65). Nilo closed the issue. `blueprint.json` keeps `rewrite-wp-config` until the wp-agentic-workflow skill decides on that rule. Aligned `CLAUDE.md` and `README.md` with the skill's theme rules (2026-11-17).
 - 2026-11-16: Page builders. Added editor support for Beaver Builder, SiteOrigin and WPBakery (Visual Composer); Brizy needs no code (tested by Nilo on a live site). The blank page no longer loads Elementor, Beaver Builder, SiteOrigin or WPBakery layout assets (Canvas and other builder templates keep them). Added `builder-preview.css` and moved the CSS to `assets/css/` and the preview template to `templates/`. Dropped Divi. Looked into Playground previews in the theme directory: an unfinished, hidden feature, not worth it for now. Playground CLI `@latest` works again. Moved the `v4.0` tag to e0e4668 and rebuilt the zip; Nilo updates the GitHub pre-release.
 - 2026-11-14: Version 4.0 prepared. Reviewed `readme.txt` and `style.css`, moved the changelog to `CHANGELOG.md` and the readme to `README.md`, removed the duotone SVG filters and the wlwmanifest link on WordPress 6.1 and 6.2, tested the zip on the minimum and latest versions and published the v4.0 pre-release. Version 3.3 is live in the theme directory.
