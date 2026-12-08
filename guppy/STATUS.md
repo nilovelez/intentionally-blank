@@ -1,22 +1,23 @@
 # Status
 
-Version 3.3 is published in the WordPress.org theme directory. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.1. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
+Version 4.0 is released on GitHub (tagged `v4.0` at commit 51d5694) and uploaded to the WordPress.org theme directory on 2026-12-08; it goes live after the directory's six-hour security delay. The uploaded files are identical to the GitHub release zip. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.2. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
 
-Version 4.0 is released on GitHub (final release, tagged `v4.0` at commit 51d5694, tested up to WordPress 7.2), with the theme zip built by `git archive`. Next: upload it to the theme directory; before that upload, the `style.css` description will be rewritten to explain what the theme does (approved by Nilo, translatable string).
+The `style.css` description was not rewritten for 4.0: it is still the old one. Rewriting it (approved by Nilo, translatable string) is pending for a later release.
 
 The front end stays the same blank page, only lighter; 4.0 is about the editing experience: block editor, classic editor and page builders, used directly or through AI tools. Supported page builders: Elementor, Beaver Builder, SiteOrigin, WPBakery (Visual Composer) and Brizy. Divi is not supported: Divi 4 adds its assets to every page and Divi 5 only ships as a theme. Milestones:
 
 1. Front end review: done.
 2. Editor styles: done (`assets/css/editor-style.css` for the classic editor, `theme.json` for the block editor).
 3. Page builders: done (`templates/builder-preview.php` and `assets/css/builder-preview.css` for builder previews; builder layout assets removed from the blank page).
-4. Theme directory listing: `readme.txt` done; the `style.css` description is pending, before the upload.
+4. Theme directory listing: `readme.txt` done; the `style.css` description is pending, for a later release.
 5. GitHub repository: `README.md` and `CHANGELOG.md` done; the repository description and topics are pending.
-6. Release 4.0: final GitHub release published; the upload to the theme directory is pending.
+6. Release 4.0: done (GitHub release and theme directory upload).
 
 ## Log
 
 Newest entries first. One per work session, brief.
 
+- 2026-12-08: Nilo uploaded 4.0 to the theme directory, with the old `style.css` description. Checked that the files in the theme SVN (`4.0/`) are identical to the GitHub release zip. Themes and plugins now go live six hours after upload.
 - 2026-12-08: WordPress 7.2 is out. Compared it with 7.1.5 on Playground: the same front-end HTML for visitors, admin pages without PHP errors, the same block editor styles. Raised "Tested up to" to 7.2, moved the `v4.0` tag to 51d5694, rebuilt the zip and published 4.0 as the final GitHub release. The Studio site is still on the old WordPress: the Studio CLI (2.2.0) no longer matches the Studio app and needs updating first.
 - 2026-11-23: Retested Playground issue WordPress/wordpress-playground#4615 (constants lost with several workers, found while working on 4.0) on Playground CLI 3.1.66: fixed (0 failures in 18 starts, against 18 of 18 on 3.1.65). Nilo closed the issue. `blueprint.json` keeps `rewrite-wp-config` until the wp-agentic-workflow skill decides on that rule. Aligned `CLAUDE.md` and `README.md` with the skill's theme rules (2026-11-17).
 - 2026-11-16: Page builders. Added editor support for Beaver Builder, SiteOrigin and WPBakery (Visual Composer); Brizy needs no code (tested by Nilo on a live site). The blank page no longer loads Elementor, Beaver Builder, SiteOrigin or WPBakery layout assets (Canvas and other builder templates keep them). Added `builder-preview.css` and moved the CSS to `assets/css/` and the preview template to `templates/`. Dropped Divi. Looked into Playground previews in the theme directory: an unfinished, hidden feature, not worth it for now. Playground CLI `@latest` works again. Moved the `v4.0` tag to e0e4668 and rebuilt the zip; Nilo updates the GitHub pre-release.
