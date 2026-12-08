@@ -2,6 +2,7 @@
 
 ## 4.0
 
+* Tested up to WordPress 7.2
 * Added a theme.json with editor styles for the block editor: system fonts, a type scale, content width and basic block styles. Nothing is loaded on the front end
 * Added a minimal editor stylesheet so the classic editor also uses system fonts
 * Added support for editing pages with Elementor, Beaver Builder, SiteOrigin, WPBakery (Visual Composer) and Brizy: the builder editor gets a minimal template with basic styles that shows the content, while visitors still get the theme's blank page
