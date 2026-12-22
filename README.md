@@ -1,5 +1,5 @@
 # Intentionally Blank
-![Intentionally Blank](docs/banner-1544x500.png)
+<picture><img src="docs/banner-1544x500.png" alt="Intentionally Blank"></picture>
 
 This is the development repository of Intentionally Blank, published at https://wordpress.org/themes/intentionally-blank/.
 
