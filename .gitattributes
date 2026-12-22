@@ -16,6 +16,7 @@
 /README.md       export-ignore
 /CHANGELOG.md    export-ignore
 /guppy           export-ignore
+/docs            export-ignore
 /blueprint.json  export-ignore
 /composer.json   export-ignore
 /composer.lock   export-ignore

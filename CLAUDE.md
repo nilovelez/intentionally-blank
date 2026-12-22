@@ -37,4 +37,4 @@ Do not use CHANGELOG.md for this: it is for users. Do not edit `guppy-sync.yml`.
 
 ## Packaging
 
-`guppy/`, `.github/` and `CLAUDE.md` are repo-only files: never include them in the theme package uploaded to WordPress.org.
+`guppy/`, `docs/`, `.github/` and `CLAUDE.md` are repo-only files: never include them in the theme package uploaded to WordPress.org.
