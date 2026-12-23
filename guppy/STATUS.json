@@ -3,9 +3,9 @@
   "title": "Intentionally Blank",
   "description": "This WordPress theme does as little as possible, on purpose.",
   "status": "active",
-  "status_text": "Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is released on GitHub and uploaded to the WordPress.org theme directory, where it goes live after a six-hour delay.",
-  "last_update": "2026-12-08 22:42:59 +0100",
-  "last_update_unix": 1796766179,
+  "status_text": "Version 4.0 (editor and page builder support, tested up to WordPress 7.2) is live in the WordPress.org theme directory. Next: rewrite the theme description for a later release.",
+  "last_update": "2026-12-23 11:03:58 +0100",
+  "last_update_unix": 1798020238,
   "url": "https://github.com/nilovelez/intentionally-blank",
   "status_url": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/guppy/STATUS.md",
   "icon": "https://raw.githubusercontent.com/nilovelez/intentionally-blank/master/docs/icon-128.png"

@@ -1,6 +1,6 @@
 # Status
 
-Version 4.0 is released on GitHub (tagged `v4.0` at commit 51d5694) and uploaded to the WordPress.org theme directory on 2026-12-08; it goes live after the directory's six-hour security delay. The uploaded files are identical to the GitHub release zip. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.2. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
+Version 4.0 is released on GitHub (tagged `v4.0` at commit 51d5694) and live in the WordPress.org theme directory (uploaded on 2026-12-08). The uploaded files are identical to the GitHub release zip. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.2. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
 
 The `style.css` description was not rewritten for 4.0: it is still the old one. Rewriting it (approved by Nilo, translatable string) is pending for a later release.
 
@@ -17,7 +17,7 @@ The front end stays the same blank page, only lighter; 4.0 is about the editing 
 
 Newest entries first. One per work session, brief.
 
-- 2026-12-22: Nilo added the project icon in `docs/` (kept out of the theme zip). Set the 128×128 version as the Guppy icon. Added a banner (1544×500) at the top of `README.md` and a GitHub social preview image (1280×640), both red with the book icon; Nilo uploaded the social preview in the repository settings.
+- 2026-12-22: Version 4.0 is live in the theme directory. Nilo added the project icon in `docs/` (kept out of the theme zip). Set the 128×128 version as the Guppy icon. Added a banner (1544×500) at the top of `README.md` and a GitHub social preview image (1280×640), both red with the book icon; Nilo uploaded the social preview in the repository settings.
 - 2026-12-08: Nilo uploaded 4.0 to the theme directory, with the old `style.css` description. Checked that the files in the theme SVN (`4.0/`) are identical to the GitHub release zip. Themes and plugins now go live six hours after upload. Updated the Studio CLI to 2.5.0 (same as the app) and the Studio site to WordPress 7.2.
 - 2026-12-08: WordPress 7.2 is out. Compared it with 7.1.5 on Playground: the same front-end HTML for visitors, admin pages without PHP errors, the same block editor styles. Raised "Tested up to" to 7.2, moved the `v4.0` tag to 51d5694, rebuilt the zip and published 4.0 as the final GitHub release. The Studio site is still on the old WordPress: the Studio CLI (2.2.0) no longer matches the Studio app and needs updating first.
 - 2026-11-23: Retested Playground issue WordPress/wordpress-playground#4615 (constants lost with several workers, found while working on 4.0) on Playground CLI 3.1.66: fixed (0 failures in 18 starts, against 18 of 18 on 3.1.65). Nilo closed the issue. `blueprint.json` keeps `rewrite-wp-config` until the wp-agentic-workflow skill decides on that rule. Aligned `CLAUDE.md` and `README.md` with the skill's theme rules (2026-11-17).
