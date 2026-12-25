@@ -3,11 +3,11 @@
 
 This is the development repository of Intentionally Blank, published at https://wordpress.org/themes/intentionally-blank/.
 
-This theme was intentionally left blank. There are times when all you need is the WordPress dashboard and a blank frontend.
+This theme was intentionally left blank. There are times when all you need is the WordPress dashboard and a blank front end.
 
 ## Description
 
-You might be using the WordPress REST API as a backend for a mobile app or you might be a minimalism obsessed hipster. Blank's frontend is a simple configurable welcome screen, while keeping the back-end fully functional.
+You might be using WordPress as a headless backend for an app, letting an AI agent build your content without a theme getting in its way, or you might just be a minimalism-obsessed hipster. Blank's front end is a simple configurable welcome screen, while the dashboard stays fully functional.
 
 The editor is not left blank, though. Posts and pages get clean, readable editor styles with system fonts, in both the block editor and the classic editor, and you can still build pages with Elementor and other builders.
 
@@ -23,7 +23,7 @@ Blank is actually safer than all those bloated multi-purpose themes. There isn't
 
 ### Can you add [insert functionality here]?
 
-I probably can, but I probably won't. Blank serves a single purpose, closing the front-end, and it does that beautifully. If there's anything more you need, fork it or install a plugin.
+I probably can, but I probably won't. Blank serves a single purpose, closing the front end, and it does that beautifully. If there's anything more you need, fork it or install a plugin.
 
 ## Changelog
 
