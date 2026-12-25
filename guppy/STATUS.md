@@ -17,6 +17,7 @@ The front end stays the same blank page, only lighter; 4.0 is about the editing 
 
 Newest entries first. One per work session, brief.
 
+- 2026-12-25: All 4.0 milestones done. Status set to inactive at Nilo's request: no active development.
 - 2026-12-25: Rewrote the `style.css` description (approved by Nilo; it mentions headless use, AI agents and the editor) and aligned the descriptions in `README.md` and `readme.txt`. No release needed for now: the new description ships with the next version. Nilo added the GitHub repository topics (wordpress, wordpress-theme, headless-wordpress, blank-theme, minimalist, block-editor, page-builder, elementor).
 - 2026-12-22: Version 4.0 is live in the theme directory. Nilo added the project icon in `docs/` (kept out of the theme zip). Set the 128×128 version as the Guppy icon. Added a banner (1544×500) at the top of `README.md` and a GitHub social preview image (1280×640), both red with the book icon; Nilo uploaded the social preview in the repository settings.
 - 2026-12-08: Nilo uploaded 4.0 to the theme directory, with the old `style.css` description. Checked that the files in the theme SVN (`4.0/`) are identical to the GitHub release zip. Themes and plugins now go live six hours after upload. Updated the Studio CLI to 2.5.0 (same as the app) and the Studio site to WordPress 7.2.
