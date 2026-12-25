@@ -2,15 +2,15 @@
 
 Version 4.0 is released on GitHub (tagged `v4.0` at commit 51d5694) and live in the WordPress.org theme directory (uploaded on 2026-12-08). The uploaded files are identical to the GitHub release zip. It requires PHP 8.2 and WordPress 6.1 and is tested up to WordPress 7.2. The theme is flagged as a special case in the theme directory, so it does not go through Theme Check.
 
-The `style.css` description was not rewritten for 4.0: it is still the old one. Rewriting it (approved by Nilo, translatable string) is pending for a later release.
+Pending: the new `style.css` description (and the matching `readme.txt` text) is in the repo and ships with the next version; there is no other change that needs a release. The GitHub repository has no topics yet.
 
 The front end stays the same blank page, only lighter; 4.0 is about the editing experience: block editor, classic editor and page builders, used directly or through AI tools. Supported page builders: Elementor, Beaver Builder, SiteOrigin, WPBakery (Visual Composer) and Brizy. Divi is not supported: Divi 4 adds its assets to every page and Divi 5 only ships as a theme. Milestones:
 
 1. Front end review: done.
 2. Editor styles: done (`assets/css/editor-style.css` for the classic editor, `theme.json` for the block editor).
 3. Page builders: done (`templates/builder-preview.php` and `assets/css/builder-preview.css` for builder previews; builder layout assets removed from the blank page).
-4. Theme directory listing: `readme.txt` done; the `style.css` description is pending, for a later release.
-5. GitHub repository: `README.md` and `CHANGELOG.md` done; the repository description and topics are pending.
+4. Theme directory listing: done (`readme.txt` and the new `style.css` description, which ship with the next version).
+5. GitHub repository: `README.md`, `CHANGELOG.md`, banner, social preview and repository description done; topics are pending.
 6. Release 4.0: done (GitHub release and theme directory upload).
 
 ## Log
